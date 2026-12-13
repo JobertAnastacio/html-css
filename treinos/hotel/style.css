@@ -1,0 +1,18 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+
+:root{
+
+    --principal:#DBDBDB;
+    --destaque: #20252D;
+
+    --titulo: "Red Hat Display", verdana, sans-serif;
+    --texto: verdana, sans-serif;
+}
