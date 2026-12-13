@@ -7,17 +7,117 @@
 @import url('https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
 
 @font-face {
-    font-family: ;
-    src: url();
+    font-family: "Tan mon";
+    src: url(fonte/TAN-MON\ CHERI.otf) format('openType');
+    font-weight: normal;
+    font-style: normal;
 }
-
-
 
 :root{
 
     --principal:#DBDBDB;
     --destaque: #20252D;
+    --blur:#20252daf;
 
-    --titulo: "Red Hat Display", verdana, sans-serif;
-    --texto: verdana, sans-serif;
+    --titulo: "Tan mon", verdana, sans-serif;
+    --texto: "Red Hat Display", verdana, sans-serif;
+}
+
+div#cama{
+    height: 100vh;
+    background: var(--destaque) url(imagens/camahotel.jpg) center center/cover no-repeat scroll;
+    position: relative;
+    
+}
+div.color{
+    position: absolute;
+    background-color: var(--blur);
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    top: 0;
+    left: 0;
+}
+div.texto{
+    z-index: 2;
+    position: relative;
+    color: var(--principal);
+}
+
+.texto h1{
+    font-family: var(--texto);
+    padding: 40px;
+    text-align: center;
+    font-size: 1.7em;
+    font-weight: normal;
+    line-height: 25px;
+}
+
+.texto nav{
+    padding: 10px;
+    display: flex;
+    flex-flow: row;
+    justify-content: left;
+    gap: 30px;
+    border-top: 0.9px solid var(--principal);
+}
+nav p{
+    font-family: var(--texto);
+    padding: 15px;
+    font-size: 1.2em;
+    font-weight: bolder;
+}
+
+.final1{
+    height: 728px;
+    padding: 30px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.final1 h2{
+    font-family: var(--titulo);
+    font-weight: 100;
+    font-size: 10em;
+    padding: 20px 90px;
+    line-height: 190px;
+    align-self:flex-end;
+}
+.final1 p{
+    font-family: var(--texto);
+    font-weight: bold;
+    font-size: 1.2em;
+    align-self:  flex-end;
+    padding: 22px;
+}
+/* fim 1° parte */
+
+div#janela{
+    background-color: var(--destaque);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+div#janela video{
+    position: absolute;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    width: 95vw;
+    height: 80%;
+    z-index: 1;
+}
+div#janela h2{
+    font-family: var(--titulo);
+    color: var(--principal);
+    z-index: 2;
+    font-size: 4em;
+    padding: 50px 0px;
+    align-self: center;
+    
 }
