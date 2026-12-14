@@ -124,7 +124,6 @@ video.back-video{
     object-fit: cover;
     z-index: 0;
     border: 1px solid var(--borda);
-    
 }
 
 div.text{
@@ -135,15 +134,24 @@ div.text{
 }
 .text h2{
     font-family: var(--titulo);
-    font-size: 4.5em;
+    font-size: 5em;
     padding: 40px;
     color: var(--principal);
     position: relative;
     z-index: 1;
+    transition: all 1s;
     
 }
+@media screen and (max-width:1550px){
+    /* fim 1° parte */
 
-@media screen and (max-width:930px){
+   .text h2{
+
+    font-size: 4em;
+    padding: 20px;
+   }
+}
+@media screen and (max-width:800px){
     .final1{
         display: flex;
         flex-flow: column;
@@ -167,7 +175,7 @@ div.text{
     /* fim 1° parte */
 
    .text h2{
-    font-size: 2.5em;
-    padding: 8px;
+    font-size: 2.3em;
+    padding: 20px;
    }
 }
