@@ -18,7 +18,7 @@
     --principal:#DBDBDB;
     --borda:#828489;
     --destaque: #20252D;
-    --blur:#20252d71;
+    --blur:#20252d63;
 
     --titulo: "Tan mon", verdana, sans-serif;
     --texto: "Red Hat Display", verdana, sans-serif;
@@ -26,7 +26,7 @@
 
 div#cama{
     height: 100vh;
-    background: var(--destaque) url(imagens/cama-hotel.png)  center bottom/cover no-repeat scroll;
+    background: var(--destaque) url(imagens/cama-hotel.png)  bottom center /cover no-repeat scroll;
     position: relative;
     
 }
@@ -60,7 +60,7 @@ div.texto{
     display: flex;
     flex-flow: row;
     justify-content: left;
-    width: 90%;
+    width: 80%;
     gap: 30px;
     border-top: 0.9px solid var(--principal);
 }
@@ -68,18 +68,17 @@ nav p{
     font-family: var(--texto);
     padding: 15px;
     font-size: 1.2em;
-    font-weight: bolder;
+    font-weight: normal;
 }
 
 .final1{
     height: 728px;
     padding: 30px;
     display: flex;
-    
     flex-flow: row wrap;
     justify-content: center;
     align-content: center;
-    align-items: center;
+    align-items: flex-end;
     gap: 40px;
     
 }
@@ -87,17 +86,18 @@ nav p{
 .final1 h2{
     font-family: var(--titulo);
     font-weight: 100;
-    font-size: 220px;
+    font-size: 150px;
     padding: 20px;
-    line-height: 220px;
+    line-height: 170px;
     transition: all 1s;
     flex: 0 1 auto;
     align-self: center;
     
+    
 }
 .final1 p{
     font-family: var(--texto);
-    font-weight: bold;
+    font-weight: 500;
     font-size: 1.4em;
     padding: 22px 22px 35px 22px;
     transition: all 1s;
@@ -149,8 +149,8 @@ div#janela h2{
     .final1 h2{
         text-align: center;
         align-self: center;
-        font-size: 7em;
-        line-height: 120px;
+        font-size: 5em;
+        line-height: 100px;
         padding: 10px ;
         
     }
