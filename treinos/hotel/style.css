@@ -16,8 +16,9 @@
 :root{
 
     --principal:#DBDBDB;
+    --borda:#828489;
     --destaque: #20252D;
-    --blur:#20252daf;
+    --blur:#20252d98;
 
     --titulo: "Tan mon", verdana, sans-serif;
     --texto: "Red Hat Display", verdana, sans-serif;
@@ -25,7 +26,7 @@
 
 div#cama{
     height: 1000px;
-    background: var(--destaque) url(imagens/camahotel.jpg) center center/cover no-repeat scroll;
+    background: var(--destaque) url(imagens/cama-hotel.png)  center bottom/cover no-repeat scroll;
     position: relative;
     
 }
@@ -107,10 +108,11 @@ div#janela{/*tentar com grid*/
 div#janela video{
     position: absolute;
     aspect-ratio: 16/9;
-    overflow: hidden;
-    width: 95vw;
+    object-fit: cover;
+    width: 90vw;
     height: 80%;
     z-index: 1;
+    border: 1px solid var(--borda);
 }
 div#janela h2{
     font-family: var(--titulo);
@@ -118,6 +120,9 @@ div#janela h2{
     z-index: 2;
     font-size: 4em;
     padding: 50px 0px;
-    align-self: center;
+    position: absolute;
+    bottom: 90px;
+    right: 35%;
+    
     
 }
