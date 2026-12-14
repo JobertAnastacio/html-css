@@ -72,7 +72,8 @@ nav p{
 }
 
 .final1{
-    height: 728px;
+    background-color: rgba(0, 255, 255, 0.315);
+    height: 75vh;
     padding: 30px;
     display: flex;
     flex-flow: row wrap;
@@ -164,12 +165,14 @@ div.text{
 }
 
 /* celular */
-@media screen and (max-width:800px){
+@media screen and (max-width:768px){
     .final1{
+        height: 60vh;
+        background-color: rgba(200, 255, 0, 0.315);
         display: flex;
         flex-flow: column;
         align-items: center;
-        justify-content: center;
+        justify-content: flex-end;
         padding: 20px;
         gap: 10px;
         
