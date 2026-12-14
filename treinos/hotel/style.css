@@ -99,7 +99,7 @@ nav p{
     font-family: var(--texto);
     font-weight: 500;
     font-size: 1.4em;
-    padding: 22px 22px 35px 22px;
+    padding: 22px 22px 50px 22px;
     transition: all 1s;
     align-self: flex-end;
     flex: 0 0 auto;
