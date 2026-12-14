@@ -24,7 +24,7 @@
 }
 
 div#cama{
-    height: 100vh;
+    height: 1000px;
     background: var(--destaque) url(imagens/camahotel.jpg) center center/cover no-repeat scroll;
     position: relative;
     
@@ -94,10 +94,10 @@ nav p{
 }
 /* fim 1° parte */
 
-div#janela{
+div#janela{/*tentar com grid*/
     background-color: var(--destaque);
     width: 100%;
-    height: 100vh;
+    height: 1000px;
     display: flex;
     flex-flow: row;
     justify-content: center;
