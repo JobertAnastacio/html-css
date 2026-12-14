@@ -18,14 +18,14 @@
     --principal:#DBDBDB;
     --borda:#828489;
     --destaque: #20252D;
-    --blur:#20252d98;
+    --blur:#20252d71;
 
     --titulo: "Tan mon", verdana, sans-serif;
     --texto: "Red Hat Display", verdana, sans-serif;
 }
 
 div#cama{
-    height: 1000px;
+    height: 100vh;
     background: var(--destaque) url(imagens/cama-hotel.png)  center bottom/cover no-repeat scroll;
     position: relative;
     
@@ -56,9 +56,11 @@ div.texto{
 
 .texto nav{
     padding: 10px;
+    margin: auto;
     display: flex;
     flex-flow: row;
     justify-content: left;
+    width: 90%;
     gap: 30px;
     border-top: 0.9px solid var(--principal);
 }
@@ -73,32 +75,41 @@ nav p{
     height: 728px;
     padding: 30px;
     display: flex;
-    flex-flow: row nowrap;
-    justify-content: space-between;
-    align-items: end;
+    
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    gap: 40px;
+    
 }
 
 .final1 h2{
     font-family: var(--titulo);
     font-weight: 100;
-    font-size: 10em;
-    padding: 20px 90px;
-    line-height: 190px;
-    align-self:flex-end;
+    font-size: 220px;
+    padding: 20px;
+    line-height: 220px;
+    transition: all 1s;
+    flex: 0 1 auto;
+    align-self: center;
+    
 }
 .final1 p{
     font-family: var(--texto);
     font-weight: bold;
-    font-size: 1.2em;
-    align-self:  flex-end;
-    padding: 22px;
+    font-size: 1.4em;
+    padding: 22px 22px 35px 22px;
+    transition: all 1s;
+    align-self: flex-end;
+    flex: 0 0 auto;
 }
 /* fim 1° parte */
 
-div#janela{/*tentar com grid*/
+div#janela{/*tentar com back ground image*/
     background-color: var(--destaque);
     width: 100%;
-    height: 1000px;
+    height: 100vh;
     display: flex;
     flex-flow: row;
     justify-content: center;
@@ -119,10 +130,35 @@ div#janela h2{
     color: var(--principal);
     z-index: 2;
     font-size: 4em;
+    align-self: flex-start;
     padding: 50px 0px;
     position: absolute;
     bottom: 90px;
-    right: 35%;
-    
-    
+}
+
+@media screen and (max-width:930px){
+    .final1{
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: space-evenly;
+        padding: 20px;
+        gap: 10px;
+        
+    }
+    .final1 h2{
+        text-align: center;
+        align-self: center;
+        font-size: 7em;
+        line-height: 120px;
+        padding: 10px ;
+        
+    }
+    .final1 p{
+       align-self: center;
+    }
+    /* fim 1° parte */
+    div#janela h2{
+        font-size: 2em;
+    }
 }
