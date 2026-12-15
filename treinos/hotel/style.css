@@ -236,7 +236,6 @@ div.tresimg div{
 
 div.tresimg img{
     width: 100%;
-    height: 100%;
     aspect-ratio: 4/3;
     overflow: hidden;
     object-fit: cover;
@@ -362,7 +361,7 @@ div.tresimg img{
 
     /* fim parte 3° */
     article.comodidades{
-        height: 165vh;
+        height: 100%;
         width: 100%;
         justify-content: flex-start;
     }
@@ -376,14 +375,12 @@ div.tresimg img{
         flex-flow: column;
         justify-content: center;
         align-items: center;
+        height: 100%;
 
     }
     div.tresimg div{
-        background-color: black;
-        width: 80%;
-    }
-    div.tresimg img{
-        height: 50%;
+        width: 100%;
+        
     }
 
     .tresimg h4{
