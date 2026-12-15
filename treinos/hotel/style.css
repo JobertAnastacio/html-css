@@ -166,6 +166,7 @@ article.luxo{
     padding: 20px;
     font-family: var(--titulo);
     font-size: 4.5em;
+    font-weight: lighter;
     width: 70%;
     transition: all 1s;
 
@@ -213,8 +214,9 @@ div.textopt1{
     /* fim parte 2° */
 
     .titulopt1 h2{
-    font-size: 3em;
+    font-size: 3.2em;
     }
+
     .textopt1 p{
     
     font-size: 1.3em;
@@ -255,17 +257,28 @@ div.textopt1{
 
     /* fim parte 2° */
 
+    article.luxo{
+        height: 100vh;
+    }
+    .titulopt1{
+        width: 100%;
+        height: 60%;
+    }
+
     .titulopt1 h2{
         font-size: 2em;
         width: 90%;
 
     }
     div.textopt1{
+        width: 100%;
+        height: 60%;
         flex-flow: column;
     }
+
     .textopt1 p{
 
-    font-size: 0.9em;
+    font-size: 1em;
 
     }
 
