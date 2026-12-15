@@ -235,8 +235,6 @@ div.tresimg div{
 }
 
 div.tresimg img{
-    max-width: 450px;
-    max-height: 400px;
     width: 100%;
     height: 100%;
     aspect-ratio: 4/3;
@@ -378,13 +376,11 @@ div.tresimg img{
         flex-flow: column;
         justify-content: center;
         align-items: center;
-        width: 100%;
-        height: 100%;
+
     }
     div.tresimg div{
         background-color: black;
-        width: 90%;
-        height: 100%;
+        width: 80%;
     }
     div.tresimg img{
         height: 50%;
@@ -392,14 +388,14 @@ div.tresimg img{
 
     .tresimg h4{
         padding: 10px;
-        font-size: 1.2em;
-        font-weight: normal;
+        font-size: 1em;
+        font-weight: bold;
 
     }
 
     .tresimg p{
         padding: 10px;
-        font-weight: normal;
+        font-weight: lighter;
         font-size: 1em;
     }
 }
